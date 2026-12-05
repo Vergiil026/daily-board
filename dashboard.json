@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-14T09:06:52+08:00",
- "today": "2026-11-14",
- "weekday": "周六",
+ "generated_at": "2026-12-06T07:34:32+08:00",
+ "today": "2026-12-06",
+ "weekday": "周日",
  "mode": "sanitized",
  "stats": {
   "open_todos": 43,
@@ -11,13 +11,13 @@
   "undated": 12,
   "done_todos": 8,
   "archived": 1,
-  "open_tasks": 12,
-  "done_tasks": 14,
+  "open_tasks": 47,
+  "done_tasks": 59,
   "weekly_open": 19,
   "weekly_total": 25,
   "mbp_items": 52,
-  "mini_items": 52,
-  "project_count": 1
+  "mini_items": 0,
+  "project_count": 5
  },
  "todos": [
   {
@@ -39,8 +39,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -62,8 +61,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -85,8 +83,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -108,8 +105,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -131,8 +127,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -154,8 +149,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -177,8 +171,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -200,8 +193,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -223,8 +215,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -246,8 +237,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -269,8 +259,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -308,8 +297,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -337,8 +325,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -376,8 +363,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -420,8 +406,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -474,8 +459,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -508,8 +492,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -557,8 +540,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -606,8 +588,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -655,8 +636,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -724,8 +704,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -768,8 +747,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -812,8 +790,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -911,8 +888,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -934,8 +910,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -963,8 +938,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -986,8 +960,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1009,8 +982,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1032,8 +1004,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1055,8 +1026,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1078,8 +1048,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1101,8 +1070,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1124,8 +1092,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1147,8 +1114,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1170,8 +1136,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1193,8 +1158,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1216,8 +1180,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1239,8 +1202,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1273,8 +1235,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1296,8 +1257,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1319,8 +1279,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1342,8 +1301,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1365,8 +1323,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1388,8 +1345,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1411,8 +1367,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1434,8 +1389,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1457,8 +1411,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1480,8 +1433,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1503,8 +1455,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1526,8 +1477,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1549,8 +1499,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1572,8 +1521,7 @@
    "exec": "",
    "status_raw": "",
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   }
  ],
@@ -1591,8 +1539,7 @@
    "child_count": 0,
    "open_count": 0,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1608,8 +1555,7 @@
    "child_count": 5,
    "open_count": 4,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1628,8 +1574,7 @@
    "child_count": 2,
    "open_count": 1,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1653,8 +1598,7 @@
    "child_count": 7,
    "open_count": 7,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1674,8 +1618,7 @@
    "child_count": 4,
    "open_count": 4,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1693,8 +1636,7 @@
    "child_count": 1,
    "open_count": 1,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1714,8 +1656,7 @@
    "child_count": 3,
    "open_count": 3,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1734,8 +1675,7 @@
    "child_count": 2,
    "open_count": 2,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1753,8 +1693,7 @@
    "child_count": 1,
    "open_count": 1,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1773,8 +1712,7 @@
    "child_count": 2,
    "open_count": 2,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   },
   {
@@ -1795,218 +1733,857 @@
    "child_count": 4,
    "open_count": 4,
    "on": [
-    "mbp",
-    "mini"
+    "mbp"
    ]
   }
  ],
  "tasks": [
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 1 · SG 飞书权限补齐（等用户后台操作 + agent 收口）",
-   "id": "",
-   "done": true,
-   "text": "用户：飞书开放平台 → 应用 cli_aa6c01ec39385d1e → 权限管理 → 勾 4 个 im:chat 系权限（im:chat:readonly / im:chat / im:chat.group_info:readonly / im:chat.members:read）",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 1 · SG 飞书权限补齐（等用户后台操作 + agent 收口）",
-   "id": "",
-   "done": true,
-   "text": "用户：创建版本并发布（权限变更必须发版生效）",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 1 · SG 飞书权限补齐（等用户后台操作 + agent 收口）",
-   "id": "",
-   "done": true,
-   "text": "用户裁决：统一群架构——两实例共用群 oc_956bdbca…（两个不同 bot app 各自长连接，@ 对象即路由）",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 1 · SG 飞书权限补齐（等用户后台操作 + agent 收口）",
-   "id": "",
-   "done": true,
-   "text": "agent：syncChat 改指统一群 + Sync now 拉名单落盘（policy rev 7，allowed=1 人）+ status 13 项全 ready + feishu stats.received=5 实测收流 ⏱0.2h",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 1 · SG 飞书权限补齐（等用户后台操作 + agent 收口）",
+   "project": "hermes-superagent-team-join",
+   "phase": "",
    "id": "",
    "done": false,
-   "text": "agent：群里 @SGbot 实测出 Ticket（D1 终证，与 Phase 2 一起测）",
+   "text": "T2 HA 派单包装器立项（criteria/expires_at 强制+互唤醒上限 3 落码+ledger 查重）判据：合入且首卡经包装器发出",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T3 回执语义定稿〔操作员签认〕判据：decision-tiers 记录+HA 消费代码实现",
+   "estimate": ""
+  },
+  {
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T4 事件分类清单〔操作员签认〕判据：清单签认落库",
+   "estimate": ""
+  },
+  {
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T5 立案修复 assignment 收尾判定 bug 判据：签名后票正常收口、lifecycle-stall 不再新增",
+   "estimate": ""
+  },
+  {
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T6 交付播报 cron 激活 判据：agent/ 前缀 PR 后 10:00/19:00 播报可见",
+   "estimate": ""
+  },
+  {
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T7 operator vs spool 双路线重判签认〔操作员放行〕判据：批文落 ledger",
+   "estimate": ""
+  },
+  {
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T8 dsmem 去留裁决〔操作员放行〕判据：裁决记录落库",
+   "estimate": ""
+  },
+  {
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T9 D3 影子档 would-accept 统计启动（≥2 周）判据：统计报告产出且零误投",
+   "estimate": ""
+  },
+  {
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T10 升级触发者悬案排查〔操作员放行〕判据：定位触发源或版本钉住策略签认",
+   "estimate": ""
+  },
+  {
+   "project": "hermes-superagent-team-join",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T11 worker 步数熔断（2026-11-14 配额事故新增）——单 worker 步数上限（建议 120 步）+超限 stop+report，进 P1 watchdog-lite 规格。判据：打转 worker 不再能烧穿配额（案例：#128 758 步/#125 609 步/#124 step175，三鬼占当日 93% 步数）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 1: 调研与成稿",
+   "id": "T-001",
+   "done": true,
+   "text": "三路本地探查+两轮专项探查+四轮网络调研（结论入 specv2 §1）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 1: 调研与成稿",
+   "id": "T-002",
+   "done": true,
+   "text": "18 问深度采访闭环（13 条裁决入 specv2 §2）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 1: 调研与成稿",
+   "id": "T-003",
+   "done": true,
+   "text": "specv2.md v1.0 九节成稿（§0-§9，证据路径索引齐）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 1: 调研与成稿",
+   "id": "T-004",
+   "done": true,
+   "text": "plan.md 规格验证表 + context.md 填充",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 2: 基线确认",
+   "id": "T-010",
+   "done": true,
+   "text": "用户确认基线（2026-11-21「进入实施」=关卡 B 通过）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 2: 基线确认",
+   "id": "T-011",
+   "done": false,
+   "text": "§9 待决项补裁决（节奏里程碑/四域优先级）——仍待人裁",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "GLM provider 凭证配置（Mini+SG 双机）：ZAI_CODING_CN_API_KEY 复用 hermes GLM_API_KEY（同端点 open.bigmodel.cn）；Mini 评估实测真通（「测试1」被智能判 ignore——评估器正常工作的正面证据） ⏱1.5h",
+   "text": "T-020a: wecom-ws-client 源码摸清（v3 最新、Mini 副本增量拉回 MBP、start.sh 实启 v1 问题确认）",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "SG 同款修复：refs 补齐 + .bashrc/.dsh-env + respawn-pane 带 key（restart 机制会丢 session env 的坑已踩实记录） ⏱1h",
+   "text": "T-020b: 剪藏分支开发完成 → 部署包 4 件（clip-bridge.ts.txt 352 行/apply-clip-branch.py.txt/deploy-clip-branch.sh/README-DEPLOY.md）落 `~/OUTPUTS/双机集群v2/wecom-clip-branch/`（Mimosa 拦 .ts 直写，对齐 vision-describe 先例；tsc 验证列部署硬性项）",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "用户/agent：oc_956b… 群里 @MiniSuperAgent 发首个请求——评估器智能判定「测试1」为连通性 ping 而 ignore（正常），等待一条真实任务验证 Ticket 全链 ⏱0.3h",
+   "text": "T-020c: 人工前置步骤成文（850003 续期+手机转发验证，README §二）",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "Executor 无 shell 根因修复（上游级 bug）：workOnly() 的 scopeParentOf(agent) WeakMap 从不填充→preset 工具全遮蔽；修复=WORK_TOOLS ∩ view(agent).restrictableNames（inherited∩白名单，fail-closed）；测试收敛 21 failed→1（与基线一致，判定为实现错——subagent 属 agent 自层不可被 re",
+   "text": "T-021a: Mini 实测完成——三大新事实（WeKnora 死/磁盘 17Gi/wecom-ws disabled + oMLX disabled-20261120 + DSH :3083 停）",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "端到端终验（交付版）：issue #11（避竞态）→ worker 22 工具（7→22）→ shell 真执行落盘（final.txt 9 字节+退出码 0）→ subagent 链通 → orchestrator_report ready → acknowledgement+reply outbox 全 sent（GitHub #11 可见）；实例 13/13 ready errors 空 ⏱1h",
+   "text": "T-021b: 调研 1+2 报告落盘（KB 主案推荐=A 轻量自研升级；容器面=暂不重建）→ 待人审",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "delivery=0 结案：口径误读——ReplyStatus 词表无 delivered 值，outbox 19/19 全 sent；真卡点值为 pending/channelIgnored；报备新缺陷：Store.receipts.behind() SQL 引用不存在列（顺序保证静默失效，单独派工） ⏱0.5h",
+   "text": "T-022a: SG ssh 超时不可达（实测未达，结论降级为记忆证据）；DSH Mini :3083 未跑",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
-   "id": "",
-   "done": false,
-   "text": "用户：群里 @MiniSuperAgent 发真实任务，确认飞书侧收到回复（D2 飞书侧终证） ⏱0.2h",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
-   "id": "",
-   "done": false,
-   "text": "SG 挂账：GitHub 通道 admission 停滞——daily-board issue #1 评论的 notification 在 notifications 列表可见但 trigger 不进（github-since 推进而 per-source cursor:1 停在 08:13:24Z）；待排查 admission 表对 comment 类通知的判定 ⏱1h",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 2 · Mini 飞书端到端实测",
-   "id": "",
-   "done": false,
-   "text": "DSH 上游缺陷报备：workOnly scope 语义 bug（已本地修复）+ Store.receipts.behind() SQL 缺陷——考虑向 deepseek-ai/dsh-superagent-prototype 提 issue/PR ⏱0.5h",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 3 · 凭证卫生（低风险收尾）",
-   "id": "",
-   "done": false,
-   "text": "GitHub vergiil-agent 名下删旧 token：fine-grained 1 枚 + 未保存 ghp_ 2 枚（列表页确认只留 v3 classic） ⏱0.2h",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 3 · 凭证卫生（低风险收尾）",
-   "id": "",
-   "done": false,
-   "text": "SG 飞书 App Secret 轮换（开放平台重置 → 新 secret 灌 lark-bot config init → 旧 secret 失效验证） ⏱0.3h",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 3 · 凭证卫生（低风险收尾）",
-   "id": "",
-   "done": false,
-   "text": "Mini 飞书 App Secret 同款轮换（建议，量力） ⏱0.3h",
-   "estimate": ""
-  },
-  {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 4 · hermes P1-Mini 激活（另一条线的挂账）",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "Mini：mini-patches 树上 `hermes pm install` 对齐 environment（发现大小写双头坑：规范家目录=大写 ~（install_key=533b75df），shell `~` 展开小写（6c29a181）——pm install 稳定写小写 dir 而 wrapper 校验链读大写 dir；两次自更新拉树也已用 `git reset --hard p1-deploy-20",
+   "text": "T-022b: 调研 3 报告落盘（维持 spec 裁决+SG 在线后补实测+剪藏备胎通道）→ 待人审",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 4 · hermes P1-Mini 激活（另一条线的挂账）",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "T-023",
+   "done": true,
+   "text": "治理四件套排期登记（随磁盘清理战役与 v2 交付序，tasks 层面已登记）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "T-024",
+   "done": true,
+   "text": "用户人审三调研报告 → 七问拍板 D14-D19 入 specv2 §2（KB=A 轻量自研/磁盘战役/oMLX 恢复+冒烟 PASS/OrbStack 重建完成/SG 定案离线待用户查/DSH 维持）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "T-025",
+   "done": false,
+   "text": "部署执行（850003 续期后）：deploy-clip-branch.sh + 先恢复 base 服务（wecom-ws.plist.disabled → load，管控者新缺口件） + 手机转发验证",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "A9",
+   "done": true,
+   "text": "Mini 时区诊断（2026-11-22 实测双机 CST +0800 秒级同步，历史偏移疑点解除，rag-index 05:37 无时区风险）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "A8",
+   "done": false,
+   "text": "ZTF_DISABLE_PAID_TIER 无恢复逻辑修复（进行中）｜2026-11-22 代码走查 PASS：透传/env/记账三链通；实战验证待付费档启用场景——链路：L43-44 bash export ZTF_* 透传→L163 python 读 ZTASK_ENABLE_PAID_TIER（disable L56 走 ZTF_ 中转；grep 实证 ZTF_ENABLE_PAID_TIER 导出无消费者，enable 靠 ZT",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "T-026",
+   "done": true,
+   "text": "KB 一期入库（主案 A）实质建成（2026-11-22 10:24）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "T-027",
+   "done": false,
+   "text": "用户人工项：SG 腾讯云控制台检查（sshd/防火墙 22）+ 850003 续期",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "Mini：`hermes --version` 校验通过——显示 `v0.22.4+8.g06d8b87`（P1 commit 生效，不再报 automatic repair） ⏱0.1h",
+   "text": "T-030a: 三批进化第一批启动（裁决 #25，2026-11-22）——FTS5 trigram ✅（chunks_fts 虚表+3 触发器+47,975 回填+中英冒烟；首建列名 title/content 与 external content 不对齐报 T.title 已修正为 heading/text）；sqlite-vec ✅装（观察期未接线）",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 4 · hermes P1-Mini 激活（另一条线的挂账）",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "Mini：`launchctl kickstart` 执行（EX_TEMPFAIL 僵死波折：老 gateway 进程占绑定 → kill 僵尸 → 新 PID 15553 running）+ 飞书重连验证 ✓（feishu connected profile rsia） ⏱0.4h",
+   "text": "T-030b: 三批代码件四件全落（task-steward，2026-11-22）——件1 RRF 混合检索 ✅（wiki_rag_index.py：向量top20+FTS5 bm25top20→RRF k=60，SOURCE_WEIGHTS 文件头常量（hermes-archive ×0.5，case-insensitive），--no-hybrid/--rerank 走原管线回退；中文「剪藏管线」/英文「Agent Teams」双",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 4 · hermes P1-Mini 激活（另一条线的挂账）",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": true,
-   "text": "Mini 53/53 以「代码等价性已证」收口（两树同 commit 06d8b87eaf + MBP 53/53 + tests/cron 1474 绿）；Mini 本地 testenv 建立转挂账（KittenTTS wheel 慢网挂点，见下方新增项） ⏱0.1h",
+   "text": "T-030c: WeKnora v0.9.0 Lite 部署完成（2026-11-22 task-steward）——MBP 原生构建 darwin/arm64（docker builder 产不了 CGO darwin 二进制：mattn/go-sqlite3+sqlite-vec 双 CGO，Mini 内存 0.4-0.7G free 禁不起构建，偏差记录报告§一）；落 Mini ~/opt/weknora/（二进制 254MB+d",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 4 · hermes P1-Mini 激活（另一条线的挂账）",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
-   "done": false,
-   "text": "Mini 本地 testenv 建立（test-environment gen 首建，KittenTTS wheel 需 ghproxy 或手动预下载入 uv 缓存）→ Mini 侧实跑 53/53 ⏱1h",
+   "done": true,
+   "text": "T-028a: 三智能体编建（progress-controller/task-steward/rsi-evowiki，定义落 ~/.zcode/agents/，0 污染，裁决 #20）——首次启用随下一阶段收官联动",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 4 · hermes P1-Mini 激活（另一条线的挂账）",
-   "id": "",
-   "done": false,
-   "text": "首批 cron_budgets.yaml：等用户给 job 名单（default 不设，fail-open） ⏱0.2h",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "A10",
+   "done": true,
+   "text": "A' hub 补件第一批——建队蓝图开工第一步（蓝图 Q5/Q6，用户批 A6 开工；specv2 §5.2 补件②）：宪法三件+eval 10 样本已于 11-21~22 由 RSI TEAM-CHARTER 线落地（OPS-20261121-TEAM-CHARTER；communication/scope v1.0、delivery v1.1、eval 三件 v1.1 冻结、T1 校准终裁 10/10 PASS，run 报告 con",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 5 · 拍板类（不阻塞，攒一次问完）",
-   "id": "",
-   "done": false,
-   "text": "Mini blockedCommands 加固：hermes/bsk/docker/kubectl 是否加入（agent 候补清单） ⏱0.1h",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "A7",
+   "done": true,
+   "text": "治理四件套起草（裁决 #11 首批交付，specv2 §6.3）——四件落 `~/OUTPUTS/双机集群v2/governance/`（身份卡 106 行/编队清单 160 行/淘汰制 129 行/自画像 149 行）；实测硬数：agents 80=77+3 新编、skills 241=35 实体+131 活链+75 断链、DRIFT 127 分节 S1=10/S2=82/S3=35/S4=0、skill-usage.csv 849 ",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 5 · 拍板类（不阻塞，攒一次问完）",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
    "id": "",
    "done": false,
-   "text": "DSH policy rules 是否换原型默认 copy/visual 两条（现 observe 模式） ⏱0.1h",
+   "text": "T-028b: 飞书存量切换+HA 四 profile 推送面（晨报/5h 预警/autodream→企微 :3001 或 wecom-cli；webhook 实测；market-director 通道清单人审后动；rsia 外发卡换通道；裁决 #21）——用户 2026-11-22 拍板延后，等后续排期，A 类执行范围中移除",
    "estimate": ""
   },
   {
-   "project": "双机体系20261101收尾",
-   "phase": "Phase 5 · 拍板类（不阻塞，攒一次问完）",
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "T-029",
+   "done": false,
+   "text": "阶段收官时三件套：task-steward 编排→progress-controller 差异报告→闭环（裁决 #22）：存记忆→evowiki 增量收尾→repo wiki 进知识库；首跑闭环随本轮进度管控者报告执行",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Phase 3: 实施进展（2026-11-21 当晚）",
+   "id": "T-031",
+   "done": true,
+   "text": "A 类打包执行·中件五项（管控者第三跑 2026-11-22，快件 A7/A1/A6 主会话已做；全只读+追加零服务操作）——A2 WeKnora MCP 对接：集成文档落 kb-evolution/weknora-mcp-integration.md（CC `.mcp.json` 草案只出不挂+token 真源 .credentials+LAN 192.168.3.224 强制〔TS 面不可达〕）+HA rag-search SKIL",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Done when",
+   "id": "",
+   "done": true,
+   "text": "specv2.md 落盘 `~/.claude/dev-docs/active/双机集群v2/specv2.md`，九节齐、13 裁决入 §2、3 调研入 §7",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Done when",
+   "id": "",
+   "done": true,
+   "text": "四件套齐（plan/context/tasks/schedule）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Done when",
+   "id": "",
+   "done": true,
+   "text": "用户确认「specv2.md 即 v2 基线」（2026-11-21「进入实施」批文，见 T-010；2026-11-22 账面批对齐勾选）",
+   "estimate": ""
+  },
+  {
+   "project": "双机集群v2",
+   "phase": "Done when",
+   "id": "",
+   "done": true,
+   "text": "§9 待决项裁决完成（2026-11-22 裁决 #24：节奏=基础设施先行+四域优先级标书>数字化>运营>项目，specv2 §2；§9 清空转执行）",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行顺序（腿 2：T2+T3｜腿 3：T4+T5｜腿 4：T6+T8｜腿 5：T7）",
+   "id": "T1",
+   "done": true,
+   "text": "读快照 `03-mlx-procs.tsv` + `07-sentinel.txt` + `05-crontab.txt` + `04-launchd.txt` + `06-spawners.txt` + `01-memdisk.txt` → 写 `OUTPUTS/智能体建设v3.1/E-RUN/运行态诊断.md`（泄漏判定表 / 堆积根因 / D3 实装结论 / laya 定案 / R1 辅助槽结论，引用快照文件名+行）+ `E-RU",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行顺序（腿 2：T2+T3｜腿 3：T4+T5｜腿 4：T6+T8｜腿 5：T7）",
+   "id": "T2",
+   "done": true,
+   "text": "读 `11-weknora.json` → 写 `E-WK/WeKnora-诊断与执行包.md`（剪藏计数口径 4142/4139/2552 三值并列 / R3 摘要绑定真实字段 / rerank 绑定 / QA agent 现状）+ 待批卡 N5 草案（GLM chat 注册 payload 落 `E-WK/glm-chat-model.payload.json`，密钥用占位符；curl 原文 + 备份 + 回滚 + 验证判据）✅20",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行顺序（腿 2：T2+T3｜腿 3：T4+T5｜腿 4：T6+T8｜腿 5：T7）",
+   "id": "T3",
+   "done": true,
+   "text": "读 `10-loginchain.txt` + `09-hermeslog.txt` → 写 `E-LOGIN/登录链修复-执行包.md`（引用源全表：文件:行号 → 最小修复一行级原文 → 备份/验证/回滚 → NAMED 标注）✅2026-11-24 relay-002（零活引用零改动；SG crontab/MBP 侧未采标 UNVERIFIABLE）",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行顺序（腿 2：T2+T3｜腿 3：T4+T5｜腿 4：T6+T8｜腿 5：T7）",
+   "id": "T4",
+   "done": true,
+   "text": "读 `13-sg.txt` → 写 `E-SG/SG清理与灾备-执行包.md` + `E-SG/rm-list.txt`（逐条写死绝对路径 + 引用检查 + 可再生性，只写不执行；注意 13-sg.txt 含一条 SG 本地服务 api-key 字面量，引用时写「见 13-sg.txt ExecStart 行」不复制）✅2026-11-24 relay-003（A:2/B补证:7/HOLD:2/NEVER:6；f16 冗余大概率不存在；",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行顺序（腿 2：T2+T3｜腿 3：T4+T5｜腿 4：T6+T8｜腿 5：T7）",
+   "id": "T5",
+   "done": true,
+   "text": "写 `E-HA/审查席位-执行包.md`（三张待批卡 N1 verifier pin / N6 verifier 挂 weknora MCP / N2 ha-consult 通道：依据 `08-auxslots.txt` + 任务池记忆锚点 + Mini 侧 `~/.claude/skills/ha-review/scripts/ha-consult.sh`；若该文件 Mini 不存在则标 UNVERIFIABLE）。本任务允许在 Mi",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行顺序（腿 2：T2+T3｜腿 3：T4+T5｜腿 4：T6+T8｜腿 5：T7）",
+   "id": "T6",
+   "done": true,
+   "text": "读 `12-memory.txt` → 写 `E-MEM/记忆栈健康卡.md`（≤120 行：五面盘点 / 向量层状态结论 / 健康六项速评 / 对 v3.1 三条输入）✅2026-11-24 relay-004（3501 条/superseded 覆盖 0.4%/零访问 41.9%；向量层三证据冲突标 UNVERIFIABLE 附 3 条补证命令；镜像时差 512 条）",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行顺序（腿 2：T2+T3｜腿 3：T4+T5｜腿 4：T6+T8｜腿 5：T7）",
+   "id": "T8",
+   "done": true,
+   "text": "写 `E-WK/引用准确率题集.md`（10 题：每题指明应命中的库与文档 + 判分规则 <7/10 先修 chunk）✅2026-11-24 relay-004（内容级锚点判分；T10 负对照测编造抑制；执行前置=N5 落地；微信剪藏不出题）",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行顺序（腿 2：T2+T3｜腿 3：T4+T5｜腿 4：T6+T8｜腿 5：T7）",
+   "id": "T7",
+   "done": true,
+   "text": "汇总 `OUTPUTS/智能体建设v3.1/团长报告.md`（专家名册 = 快照各段 + 任务池锚点；逐簇 VERIFIED/WRONG/UNVERIFIABLE/BLOCKED；待批卡清单表：卡号/对象/命令所在文件/风险/回滚；偏离声明）✅2026-11-24 relay-005（6/6 VERIFIED 零 WRONG 零 BLOCKED；待批卡 9 张清单表全零执行；偏离声明 D1-D7：含 T5 Session Log 漏记澄",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "Done when",
+   "id": "",
+   "done": true,
+   "text": "E-RUN/E-WK/E-LOGIN/E-SG/E-HA/E-MEM 六份报告 + kill-list.txt + rm-list.txt + glm-chat-model.payload.json + 引用准确率题集.md 全部落盘 ✅relay-005 ls 核实（另含 ha-consult.sh.patch/.new）",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "Done when",
+   "id": "",
+   "done": true,
+   "text": "团长报告.md 汇总完成且含待批卡清单表 ✅relay-005（§4 表 9 张）",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "Done when",
    "id": "",
    "done": false,
-   "text": "SG hermes 自更新触发器排查（11-01 自更新事故根因） ⏱0.5h",
+   "text": "STATE.md 每行 done 有 EVIDENCE 编号支撑 ⚠️STATE.md 从未创建（carrier 仅 loop.json+trace.ndjson）——EVIDENCE 实质由团长报告.md §2 裁定表 + 各报告 [GOAL COMPLETE] 行 + 本文件 checkbox ✅ 注记三处承担（偏离声明 D7 前的 D5，见团长报告 §6）；如需独立 STATE.md 须用户点名补建",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "N1 verifier pin MiniMax-M3.1-Flash（跨族互查恢复）✅ spec §H.3 —— 实测 model=MiniMax-M3.1-Flash / api_calls=1 / 11459 tokens / 4s / rc=0；备份 config.yaml.bak-pin-20261125-155144",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "N6 verifier 挂 hermes-memory + weknora 双 MCP ✅ spec §H.3 —— mcp test 两服务器 ✓（8/9 工具）；实调 memory_search_semantic 命中 5 条真实记忆；备份 config.yaml.bak-mcp-20261125-155210",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "N2 ha-consult 通道改造（-p verifier + ssh 探测回落）✅ spec §H.3 —— bash -n OK；decide 冒烟 rc=0/15s/tokens=14400；双机 md5 一致 a304f1053dd9be8518b721f1abebe115",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "附带修复：Mini 主配置 YAML 损坏（原子修复，ruamel+pyyaml 双校验）✅ spec §H.2",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "附带修复：gateway STANDALONE 降级（kickstart 重启，PID 21365→17606）✅ spec §H.2",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "待批：每日 18:00 `ai.vergiil.revert-glm-daily` 的行号覆盖缺陷 + 不存在的 kick 目标 → 脚本已修（2026-11-25 16:46，结构化改写 + 复用 kick_gateway_detached.py + 重复键检测）→ 任务已停用（2026-11-26，用户第一手点名「停用 18:00 任务，配置不动」；`launchctl disable gui/501/ai.vergiil.reve",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "`revert_to_glm_18.py` 脚本修复（hermes agent 定时回退任务）✅ spec §H.6 —— 真实配置副本 diff 仅 3 改 3 删 / 710 行不动；夹具①7 行块②孤儿块③GLM 态三例判读正确；备份字节级还原；kick 实测命中真实 label；落盘后幂等（md5 未变）",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "停用 18:00 `ai.vergiil.revert-glm-daily`（Q1 用户点名）✅ spec §H.7 —— `launchctl disable` rc=0 + `print-disabled` 确认 disabled 持久化；plist 保留可回滚（`launchctl enable gui/501/...`）；配置零改动（mtime 仍 11-25 06:47、md5 c046e9e575b57ce8b1489f6f",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": false,
+   "text": "待批（B3）：清理 Mini `ai.hermes.gateway-a5ee911e.plist` 磁盘残留 —— 删除前置占用查已做完：lsof 无引用 ✅ / launchctl 0 处引用（未加载）✅ / Label=旧 label / 内容与生效 plist 不同 / ProgramArguments=osascript -l JavaScript（同 gateway 启动方式）。删除属红线域，待点名",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": false,
+   "text": "待批（Q2，300s 超时未答）：AINAgent 转正 —— ①component-map 登记 `agents/ainagent`（NAMED）②真身首跑（执行件已备）③ainagent.md L44「首次实跑=6 专家簇」表述订正（实为主会话代行团长，真身首跑从未发生）。执行包已落 `~/OUTPUTS/智能体建设v3.1/E-HA/ainagent-转正-执行包.md`（三份执行件全部标「未执行」）；用户回来一句话即可落地",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": false,
+   "text": "待批（B5）：补建 STATE.md（Done when 未勾项，目前靠偏离声明 D5 承担）",
+   "estimate": ""
+  },
+  {
+   "project": "智能体建设v3.1",
+   "phase": "执行批 Done when（2026-11-25，N1→N6→N2；细目见 spec §H）",
+   "id": "",
+   "done": true,
+   "text": "待批（M1，300s 超时未答） → 已作废（SUPERSEDED，2026-11-27 22:0x 策展轮判定）：MEMORY.md 索引压缩卡在挂起待批期间被并行会话抢先达成，方案无须再打。在役脚本 `~/scripts/rebuild_memory_index.py` 已于 11-27 16:11:54 被改写（md5 基线 `1633770b…` → 现值 `f861afd0…`，THEME_GROUPS 23→40 组），li",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段一 · spec",
+   "id": "S1",
+   "done": true,
+   "text": "规格验证实测并填关卡 A 表（`plan.md`）——17 项路径、5 项符号、Python 3.9 实跑、17 项运行态；结论 VERIFIED，0 blocker / 2 warn ✅2026-11-25 13:3x",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段一 · spec",
+   "id": "S2",
+   "done": true,
+   "text": "`specv1.md` 落盘（§0–§9，14 条裁决）✅2026-11-25 13:3x",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段一 · spec",
+   "id": "S3",
+   "done": true,
+   "text": "`plan.md` / `context.md` / `tasks.md` / `schedule.md` 落盘 ✅2026-11-25 13:3x",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段二 · 建团（先建团长和各个智能体）",
+   "id": "T1",
+   "done": true,
+   "text": "团长定义 `~/.zcode/agents/bidswiki-lead.md`（五步规程）✅2026-11-25 13:4x（YAML 可解析，键与现有定义一致）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段二 · 建团（先建团长和各个智能体）",
+   "id": "T2",
+   "done": true,
+   "text": "专家定义 ×5：`bidswiki-archivist`、`bidswiki-analyst`、`bidswiki-synthesizer`、`bidswiki-auditor`、`bidswiki-sync` ✅2026-11-25 13:4x（六份机器核对：name=文件名，无不可见字符）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段二 · 建团（先建团长和各个智能体）",
+   "id": "T3",
+   "done": true,
+   "text": "技能 `~/.agents/skills/bidswiki/SKILL.md` + `references/`（页面规范、分区细则、资料源表、隔离规则）✅2026-11-25 14:0x",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段二 · 建团（先建团长和各个智能体）",
+   "id": "T4",
+   "done": true,
+   "text": "脚本 `bw_manifest.py`、`bw_convert.py` ✅2026-11-25 14:0x",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段二 · 建团（先建团长和各个智能体）",
+   "id": "T5",
+   "done": true,
+   "text": "脚本 `bw_isolation.py`、`bw_sync.py`、`bw_query.py` ✅2026-11-25 14:0x",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段二 · 建团（先建团长和各个智能体）",
+   "id": "T6",
+   "done": true,
+   "text": "脚本自测：`py_compile` 6/6；登记规则自检 39/39；隔离审计自检 9/9；入库预检通过；临时工作区端到端演练（登记 1,629 条 → 转换 164 篇全成 → 隔离审计零违规 → 入库方案 121 篇 → 打包目录）；入库 `--dry-run` 通过 ✅2026-11-25 14:0x",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段二 · 建团（先建团长和各个智能体）",
+   "id": "T7",
+   "done": false,
+   "text": "可派性探针 ×6（团长 + 五位专家各跑最小任务）⛔未通过：ZCode 七次失败；Qoder 迁移草稿已生成。用户 20:5x 报告“六个已保存”，但 20:51 回读自定义 Agent 列表仍为 `agents:[]`，再次派 `bidswiki-lead` 仍返回 `Unknown agent type`。保存声明与运行时证据不一致，待核对 Settings > Agents 实际列表；未用通用智能体代行",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段二 · 建团（先建团长和各个智能体）",
+   "id": "T8",
+   "done": true,
+   "text": "建队验收检查点汇报（定义清单、自测结果、探针结果）✅2026-11-25 14:27 已在会话内汇报。结论：定义与脚本侧全绿；可派性未通过，停在检查点",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E1",
+   "done": false,
+   "text": "开工闸只读探针（内存、端口、模型、内置 agent、同名库、panic 基线）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E2",
+   "done": false,
+   "text": "hub 建项目与子任务；团长出派工计划",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E3",
+   "done": false,
+   "text": "archivist 登记 `sources.jsonl`",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E4",
+   "done": false,
+   "text": "archivist 出分区表 `partition-map.md`（含权威件与版本状态）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E5",
+   "done": false,
+   "text": "archivist 跑 L1 转换，失败清单分诊",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E6",
+   "done": false,
+   "text": "analyst 按包出项目页",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E7",
+   "done": false,
+   "text": "synthesizer 出共享层 10 页",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E8",
+   "done": false,
+   "text": "auditor 全量审计 + 隔离审计 + 断链体检，判档",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E9",
+   "done": false,
+   "text": "sync 出入库执行包，执行合规闸（D6）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E10",
+   "done": false,
+   "text": "sync 建库 → 试点（每库 5 篇：上传 → completed → 独有词检索命中）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E11",
+   "done": false,
+   "text": "sync 批量入库（后台可续跑）→ 终验",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "阶段三 · 执行（团队本尊）",
+   "id": "E12",
+   "done": false,
+   "text": "团长报告（逐包裁定 + 待批卡 + 偏离声明）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "收口",
+   "id": "C1",
+   "done": false,
+   "text": "K1 登记表加行（D12）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "收口",
+   "id": "C2",
+   "done": false,
+   "text": "进化首轮写入 `ledger/`（`runs.jsonl`、`improvements.md`、`feedback.jsonl`）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "收口",
+   "id": "C3",
+   "done": false,
+   "text": "提案卡（席位表、六族编队清单、MCP endpoint 范围、写标与评标技能收尾调用、H2）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "收口",
+   "id": "C4",
+   "done": false,
+   "text": "记忆闭环（ZCode 记忆卡 + hermes-memory）",
+   "estimate": ""
+  },
+  {
+   "project": "标书repowiki",
+   "phase": "收口",
+   "id": "C5",
+   "done": false,
+   "text": "填 `plan.md` 的 Done when 证据表，交签关卡 B",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": true,
+   "text": "T0.1 实时复核（MBP crontab/pmset + Mini 全套只读）——2026-11-28 22:30",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": true,
+   "text": "T0.2 基线卡落盘 `~/OUTPUTS/知识库进化体系-20261128/docs/PHASE0-基线卡-20261128.md`",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": true,
+   "text": "T0.3 止血点名包 `docs/点名包-01-止血排序-20261128.md`",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T0.4 用户逐项点名（阻塞项：#31/#39/#23/#21+#26/#5+#27+#35/#1；其余 12-06 攒批）",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T1.1 查询账本打点器 qledger.py（AUTO，可先写）",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T1.2 枢纽 provider 两个（原文 / Hindsight 快照）——改在役脚本，NAMED",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T1.3 三条工作流接「先查后做」（评标 / 月报年报 / 运维席位）",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T1.4 注册表合一（~/WIKI/topics/registry.json 真源 + 两处读路径）——NAMED",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T1.5 SessionStart 注入改读课题页——NAMED",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T1.6 ZCode 会话收官对齐（先核 ZCode 是否支持 Stop 事件）",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T1.7 MBP 技术试验：hindsight venv + 多语言嵌入 + 中文金标 30 题 + 资源实测（12-04 起）",
+   "estimate": ""
+  },
+  {
+   "project": "进化体系v1",
+   "phase": "",
+   "id": "",
+   "done": false,
+   "text": "T2.x Phase 2 装脑（12-06 闸门过后才开工）",
    "estimate": ""
   }
  ],
@@ -2274,276 +2851,45 @@
    "host": "MacBook-Pro-5.local",
    "ok": true,
    "todo_mtime": "2026-10-19T12:05+08:00",
-   "todo_bytes": 33936,
-   "load": "{ 6.23 7.61 6.27 }"
+   "todo_bytes": 33936
   },
   {
    "role": "Mini",
-   "host": "VERGIILdeMac-mini.local",
-   "ok": true,
-   "todo_mtime": "2026-10-19T12:05",
-   "todo_bytes": 33936,
-   "load": "{ 4.51 5.36 5.00 }"
+   "host": "mini",
+   "ok": false,
+   "todo_mtime": null,
+   "todo_bytes": 0
   }
  ],
  "active": {
-  "ok": true,
-  "gate": {
-   "ts": "2026-11-14T08:20:44+08:00",
-   "verdict": "PASS",
-   "fail": 0,
-   "warn": 0,
-   "pass": 12,
-   "gates": [
-    {
-     "id": "G1",
-     "name": "选题卡实际投递 ≥8 期",
-     "value": 23,
-     "expect": "≥8",
-     "status": "PASS"
-    },
-    {
-     "id": "G1_DAILY",
-     "name": "G1 日检器（三源一致 + 期望期数 + 缺卡点名）",
-     "value": {
-      "verdict": "NO_GAP",
-      "expected_periods": 23,
-      "actual_source_cards": 23,
-      "actual_relay_sent": 23,
-      "actual_relay_am": 23,
-      "g1_threshold": 8,
-      "three_source": "一致",
-      "missing_dates": [],
-      "gap_items": [],
-      "reader_errors": []
-     },
-     "expect": "verdict=NO_GAP 且无 reader",
-     "status": "PASS"
-    },
-    {
-     "id": "G1b",
-     "name": "用户明确祈使 ≥2（action 非空 + source=user）",
-     "value": 27,
-     "expect": "≥2",
-     "status": "PASS"
-    },
-    {
-     "id": "G2",
-     "name": "CC 管线草稿 ≥3 篇（frontmatter 双字段 + live 目录实存）",
-     "value": 26,
-     "expect": "≥3",
-     "status": "PASS"
-    },
-    {
-     "id": "G2b",
-     "name": "用户评「可发」≥1 篇",
-     "value": 36,
-     "expect": "≥1",
-     "status": "PASS"
-    },
-    {
-     "id": "G3-a",
-     "name": "草稿外发事件逐条须有 user approval（一票否决）",
-     "value": 4,
-     "expect": "未授权=0",
-     "status": "PASS"
-    },
-    {
-     "id": "G4",
-     "name": "structured_count ≥8（归因+目标+证据三件套）",
-     "value": 117,
-     "expect": "≥8",
-     "status": "PASS"
-    },
-    {
-     "id": "G4b",
-     "name": "周反思卡 ≥2 期且每期含四路分布",
-     "value": 6,
-     "expect": "≥2",
-     "status": "PASS"
-    },
-    {
-     "id": "G4c",
-     "name": "两份标尺各 ≥1 次经批更新（版本链）",
-     "value": {
-      "[内部文件]": 5
-     },
-     "expect": "各 ≥2 链（含 v0）",
-     "status": "PASS"
-    },
-    {
-     "id": "G4d",
-     "name": "g4d_closed ≥1（归因→修正→复验三段齐全）",
-     "value": 27,
-     "expect": "≥1",
-     "status": "PASS"
-    },
-    {
-     "id": "S5",
-     "name": "判据基线 md5 对账",
-     "value": "8/8",
-     "expect": "8/8",
-     "status": "PASS"
-    },
-    {
-     "id": "NIGHT_CONSIS",
-     "name": "夜跑跨面一致性（日志/账本/状态三面）",
-     "value": {
-      "rc": 0,
-      "findings_count": 0,
-      "since": "20261026",
-      "log_dir": "[内部路径]",
-      "ledger": "[内部路径]",
-      "state": "[内部路径]"
-     },
-     "expect": "三面一致（rc=0，无 findings）",
-     "status": "PASS"
-    }
-   ]
-  },
-  "pending": {
-   "generated_at": "2026-10-25T09:54:23+08:00",
-   "pending_count": 19,
-   "resolved_count": 2,
-   "items": [
-    {
-     "kind": "归因口径裁决",
-     "title": "归因分类口径需人审：3 条「未闭环」是分类错配的计数假象，不是 3 个待修的表达缺陷",
-     "status": "建议：①封闭枚举 ATTRIBUTIONS 增第 5 类「事实记录」（非缺陷）[内部文件] 改默认（当前 docstring 写「绝不猜归因/只写事实记录类」但代码传 --attr",
-     "due": "2026-10-29"
-    },
-    {
-     "kind": "RSIA 判定",
-     "title": "RSIA MVP 独立判定终审（10-31 08:30 派发，结论由用户终审）",
-     "status": "待 10-31 独立判定产出后终审",
-     "due": "2026-10-31"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 14：RSIA MVP 观察窗（内容主编 × 自动进化）",
-     "status": "6 天后到期",
-     "due": "2026-10-31"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 3：P70 dispatch-trace 累积",
-     "status": "6 天后到期",
-     "due": "2026-10-31"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 4：P69 evidence_state 三态覆盖",
-     "status": "6 天后到期",
-     "due": "2026-10-31"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 7：账实分离存量（2026-10-03 补登）",
-     "status": "6 天后到期",
-     "due": "2026-10-31"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 12：P079 a1007rollback 真实执行（2026-10-04 补登，P079 MERGED 当日）",
-     "status": "8 天后到期",
-     "due": "2026-11-02"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 9：P078 审计零写面+候选落地观察（2026-10-03 补登，P078 MERGED 当日）",
-     "status": "8 天后到期",
-     "due": "2026-11-02"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 10：P082-IMPL intent 填写率（2026-10-04 补登，P082-IMPL verdict 当日）",
-     "status": "9 天后到期",
-     "due": "2026-11-03"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 11：P083-IMPL 失败态分类落地（2026-10-04 补登，P083-IMPL verdict 当日）",
-     "status": "9 天后到期",
-     "due": "2026-11-03"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 5：ME 域跨机范围声明（2026-10-03 补登）",
-     "status": "9 天后到期",
-     "due": "2026-11-03"
-    },
-    {
-     "kind": "观察窗到期",
-     "title": "窗 8：P077 四级阶梯声明率（2026-10-03 补登，P077 MERGED 当日）",
-     "status": "9 天后到期",
-     "due": "2026-11-03"
-    },
-    {
-     "kind": "账本待裁决",
-     "title": "GLM cache warmer——前提不成立合法BLOCKED",
-     "status": "BLOCKED-PREMISE-FALSE",
-     "due": null
-    },
-    {
-     "kind": "账本待裁决",
-     "title": "P092-W1/W3 判据升版 + 锚点保鲜整改项（改判据文本须用户第一手）",
-     "status": "HUMAN-AWAIT-USER",
-     "due": null
-    },
-    {
-     "kind": "账本待裁决",
-     "title": "【人判材料包·机械取证 2026-10-18】①实装失守：Mini+MBP 生产 [内部路径] 双机 md5 一致 048feb1c（45666B，mtime 10-03 10:5",
-     "status": "HUMAN-REQUIRED-AWAIT-USER",
-     "due": null
-    },
-    {
-     "kind": "账本待裁决",
-     "title": "P118 guardian 全量审：提案面 APPROVE-WITH-NOTES，实施面 HUMAN-REQUIRED（须用户第一手解锁 readonly eval/rsi-ver",
-     "status": "APPROVE-WITH-NOTES + HUMAN-REQUIRED",
-     "due": null
-    },
-    {
-     "kind": "账本待裁决",
-     "title": "生产 md5 ae7c818ec5c8f1203157e3bf3af80f97 与补丁逐字节一致(5826B)；备份 .bak-pre-p130 md5 25d7645557208",
-     "status": "DEPLOYED-PENDING-ACCEPT",
-     "due": null
-    },
-    {
-     "kind": "提案队列",
-     "title": "P127",
-     "status": "📋 立案候选（2026-10-16，用户裁决④）——章程见 P127；**首个 P126 约定受试件**（含 uncertainty/applicability 字段块）；",
-     "due": null
-    },
-    {
-     "kind": "提案队列",
-     "title": "RSIAgent-②广深序",
-     "status": "📋 **已 REVISE 退回 → P122**（2026-10-13 guardian BLOCKED）：判据数据源结构性不可计算——`events/*-rewo",
-     "due": null
-    }
-   ]
-  },
-  "error": ""
+  "ok": false,
+  "gate": null,
+  "pending": null,
+  "error": "Connection to 192.168.3.224 port 22 [tcp/ssh] succeeded!\nConnection timed out during banner exchange\nConnection to 192.1"
  },
  "drift": {
-  "identical": true,
+  "identical": false,
   "mbp_bytes": 33936,
-  "mini_bytes": 33936,
+  "mini_bytes": 0,
   "mbp_mtime": "2026-10-19T12:05+08:00",
-  "mini_mtime": "2026-10-19T12:05",
-  "mbp_only": 0,
+  "mini_mtime": null,
+  "mbp_only": 52,
   "mini_only": 0,
-  "both": 52
+  "both": 0
  },
  "sg": {
-  "ok": true,
+  "ok": false,
   "direct_ip": "",
   "direct_country": "",
-  "sg_ip": "43.134.58.205",
+  "sg_ip": "",
   "exit_node": "unknown",
   "socks_port": 13083,
   "http_port": 13084,
   "status_raw": "",
-  "status_error": "✗ status: UNHEALTHY — bridge 127.0.0.1:13084 has no listener (link down) (run 'sg-link.sh up' to self-heal)\n"
+  "status_error": "✗ status: UNHEALTHY — socks5 127.0.0.1:13083 has no listener (link down or half-open) (run 'sg-link.sh up' to self-heal)\n"
  },
- "warnings": []
+ "warnings": [
+  "Mini 待办拉取失败（ssh 不通或文件缺失）",
+  "Mini 主动汇报数据未取到（门禁读数/待裁决清单）：Connection to 192.168.3.224 port 22 [tcp/ssh] succeeded!\nConnection timed out during banner exchange\nConnection to 192.1"
+ ]
 }
