@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T07:30:00+08:00",
- "today": "2026-12-13",
- "weekday": "周日",
+ "generated_at": "2026-12-17T07:30:00+08:00",
+ "today": "2026-12-17",
+ "weekday": "周四",
  "mode": "sanitized",
  "stats": {
   "open_todos": 43,
@@ -2922,13 +2922,13 @@
    "ok": true,
    "todo_mtime": "2026-10-19T12:05",
    "todo_bytes": 33936,
-   "load": "{ 1.96 2.39 2.38 }"
+   "load": "{ 2.04 2.06 1.93 }"
   }
  ],
  "active": {
   "ok": true,
   "gate": {
-   "ts": "2026-12-13T06:30:43+08:00",
+   "ts": "2026-12-17T06:30:10+08:00",
    "verdict": "FAIL",
    "fail": 2,
    "warn": 0,
@@ -2937,7 +2937,7 @@
     {
      "id": "G1",
      "name": "选题卡实际投递 ≥8 期",
-     "value": 47,
+     "value": 50,
      "expect": "≥8",
      "status": "PASS"
     },
@@ -2946,16 +2946,19 @@
      "name": "G1 日检器（三源一致 + 期望期数 + 缺卡点名）",
      "value": {
       "verdict": "GAP_DETECTED",
-      "expected_periods": 47,
-      "actual_source_cards": 47,
+      "expected_periods": 50,
+      "actual_source_cards": 49,
       "actual_relay_sent": 46,
       "actual_relay_am": 0,
       "g1_threshold": 8,
       "three_source": "不一致",
       "missing_dates": [
-       "2026-12-12"
+       "2026-12-12",
+       "2026-12-15",
+       "2026-12-16"
       ],
       "gap_items": [
+       "cards.actual_periods",
        "cards.missing_dates",
        "relay_sent.periods",
        "relay_am.periods",
